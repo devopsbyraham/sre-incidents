@@ -2,7 +2,7 @@ Absolutely. For a **7-year DevOps/SRE profile**, the recruiter will expect more 
 
 Here is a more technical, production-level version you can use for interviews.
 
-# 🔥 Top 10 Production Troubleshooting Scenarios
+#  Top 10 Production Troubleshooting Scenarios
 
 ### Senior DevOps / SRE Interview Perspective
 
@@ -93,7 +93,7 @@ Add:
 
 ---
 
-# 2. 🔥 High CPU / Application Latency
+# 2.  High CPU / Application Latency
 
 ### Production Scenario
 
