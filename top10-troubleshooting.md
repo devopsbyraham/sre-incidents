@@ -916,15 +916,15 @@ NetworkPolicy
 Load Balancer issue
 ```
 
-### Interview Learning
+###  Learning
 
 > **For network incidents, I troubleshoot from the source workload's network namespace rather than assuming the network is broken globally.**
 
 ---
 
-# 🧠 My Production Troubleshooting Method
+# 🧠  Production Troubleshooting Method
 
-For every incident, I follow the same framework:
+For every incident,  follow the same framework:
 
 ```text
 1. DETECT
@@ -983,9 +983,7 @@ Say:
 
 ---
 
-# 🏆 The One Sentence Recruiters Remember
 
-> **"My troubleshooting approach is evidence-driven: I establish impact, isolate the failure domain using metrics, logs and events, correlate it with recent changes, mitigate safely, identify the root cause, verify recovery, and implement preventive controls so the incident doesn't repeat."**
 
 ### Senior DevOps mindset
 
