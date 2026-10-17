@@ -1,6 +1,5 @@
-# EKS Interview Guide for 10+ Years DevOps Engineers
+# EKS Interview Guide for Expert DevOps Engineers
 
-Questions and model answers, organised by topic. Answers are written the way a senior engineer should speak in an interview: short, with trade-offs and real-world detail. Replace the generic examples with your own numbers and stories.
 
 **How to answer any question:** Context → What I did → Trade-offs → Result (with numbers).
 
