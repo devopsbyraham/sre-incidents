@@ -526,14 +526,3 @@ kubectl logs -n kube-system -l app.kubernetes.io/name=karpenter
 
 ---
 
-## 12. Final Preparation Checklist
-
-- [ ] Can you draw the **packet flow** (client → ALB → pod) and the **IRSA/Pod Identity** flow from memory?
-- [ ] Do you have 2-3 real **incident stories** with numbers (impact, MTTR, fix)?
-- [ ] Can you explain **why** you chose each tool (Karpenter, ArgoCD, Kyverno), not just what it is?
-- [ ] Do you know current topics: **Karpenter, Pod Identity, Access Entries, EKS Auto Mode, Gateway API, Cilium, Bottlerocket/AL2023, Upgrade Insights**?
-- [ ] Do you have **cost-saving results** as percentages or dollar amounts?
-- [ ] Can you explain an **upgrade** end to end, including what you'd check and the rollback story?
-- [ ] Are you ready for "what would you do differently?" on every answer?
-
-> Tip: Verify version-specific details (support windows, add-on behaviour, feature availability) against the current AWS EKS documentation before the interview, since these change frequently.
