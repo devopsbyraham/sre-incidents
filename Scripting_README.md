@@ -1,19 +1,6 @@
 # DevOps Interview Scripting Handbook — Python + Bash
 
-**Target:** DevOps / SRE engineers with 3–10 years of experience  
-**Goal:** Practice short scripts, explain the logic clearly, and discuss production safety.
 
-> Interview note: These are common, practical DevOps automation patterns—not a verified ranking by interview frequency. Interviewers may ask you to adapt them to their environment.
-
-## How to explain any script in an interview
-
-Use this sequence:
-
-1. **Problem:** What repetitive operational task does it solve?
-2. **Approach:** Explain the logic in 2–3 steps.
-3. **Failure handling:** What happens if a command, file, or network request fails?
-4. **Safety:** How do you avoid destructive actions and protect secrets?
-5. **Production improvement:** Add logging, metrics, configuration, retries, tests, and least privilege as appropriate.
 
 ## Prerequisites
 
@@ -682,6 +669,6 @@ print("Deployment pre-check passed")
 - **Day 6:** Script 14 — recovery, permissions, and failure handling.
 - **Day 7:** Rewrite five scripts from memory and explain their production trade-offs aloud.
 
-## Final interview rule
+## Rahams Tip
 
 Do not just memorize code. Be ready to explain **the input, expected output, exit codes, failure cases, security concerns, and production improvements** for every script. A short script with good reasoning is more convincing than a long script you cannot explain.
