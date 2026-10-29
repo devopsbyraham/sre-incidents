@@ -1,6 +1,4 @@
-Absolutely. For a **7-year DevOps/SRE profile**, the recruiter will expect more than “I checked logs and restarted the pod.” You should demonstrate **layer-by-layer troubleshooting, commands, signals, root-cause isolation, mitigation, and prevention**.
 
-Here is a more technical, production-level version you can use for interviews.
 
 #  Top 10 Production Troubleshooting Scenarios
 
